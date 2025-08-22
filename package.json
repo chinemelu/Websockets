@@ -1,0 +1,10 @@
+{
+  "name": "Websockets",
+  "version": "1.0.0",
+  "description": "Websockets playground",
+  "main": "app.js",
+  "repository": "git@github_personal.com:chinemelu/Websockets.git",
+  "author": "Chinemelu Nwosu <chinemelunwosu@gmail.com>",
+  "license": "MIT",
+  "private": null
+}
